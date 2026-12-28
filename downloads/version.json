@@ -1,0 +1,11 @@
+{
+  "android": "2.52.7",
+  "android_url": "https://firebasestorage.googleapis.com/v0/b/arqfloweb.firebasestorage.app/o/releases%2Fandroid%2Fapp-release.apk?alt=media&token=63b80f93-17b4-4c2d-8636-1bab572f7d34",
+  "desktop": "2.52.9",
+  "desktop_url": "https://firebasestorage.googleapis.com/v0/b/arqfloweb.firebasestorage.app/o/releases%2Fdesktop%2FGymaster%20Desktop%20Setup%202.52.9.exe?alt=media&token=189639c1-4853-4f23-abad-a3955369af9c",
+  "control": "1.1.0",
+  "control_url": "https://firebasestorage.googleapis.com/v0/b/arqfloweb.firebasestorage.app/o/releases%2Fcontrol%2FOlivaresControl_Setup.exe?alt=media&token=458d598e-a5aa-4857-b9ee-7130fa0bb743",
+  "control_portable_url": "https://firebasestorage.googleapis.com/v0/b/arqfloweb.firebasestorage.app/o/releases%2Fcontrol%2FOlivaresControl_Portable.exe?alt=media&token=9585e92a-015d-43a4-ad54-be44e83980e4",
+  "cronometro": "1.2.0",
+  "cronometro_url": "https://firebasestorage.googleapis.com/v0/b/arqfloweb.firebasestorage.app/o/releases%2Fcronometro%2FBoxeoTimer_Release.apk?alt=media&token=b7d1773f-790e-46e6-be81-91370eb88e30"
+}

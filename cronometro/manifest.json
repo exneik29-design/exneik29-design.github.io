@@ -1,0 +1,25 @@
+{
+  "short_name": "RoundApex",
+  "name": "RoundApex • Timer de Combate",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#181B20",
+  "theme_color": "#FF6A00",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "es",
+  "description": "RoundApex: Cronómetro profesional de combate, artes marciales y fitness."
+}

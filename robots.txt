@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /strategy/
+Disallow: /blocked
+Disallow: /license-expired
+
+Sitemap: https://arqfloweb.com/sitemap.xml
